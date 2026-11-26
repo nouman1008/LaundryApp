@@ -1,7 +1,6 @@
 // Change this address whenever your PC receives a different local IP.
 // For deployment, set EXPO_PUBLIC_API_URL to your HTTPS API base URL.
-export const API_BASE_URL = (
-  process.env.EXPO_PUBLIC_API_URL || "http://10.52.255.97:5000/api"
+export const API_BASE_URL = process.env.EXPO_PUBLIC_API_URL || "https://laundry-app-weld-eight.vercel.app/api"
 ).replace(/\/$/, "");
 
 export function normalizePhone(value: string): string {
